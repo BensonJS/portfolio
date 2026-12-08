@@ -1,0 +1,41 @@
+/* I customize Bootstrap variables to match the cinematic colours of my work. */
+:root, [data-bs-theme="dark"] {
+  --bs-primary: #b82035;
+  --bs-primary-rgb: 184, 32, 53;
+  --bs-body-bg: #101010;
+  --bs-body-color: #f5f5f5;
+  --bs-secondary-color: #b5b5b5;
+  --bs-link-color: #ff9aa8;
+  --bs-link-color-rgb: 255, 154, 168;
+  --bs-link-hover-color: #ffd0d6;
+  --bs-link-hover-color-rgb: 255, 208, 214;
+}
+body { line-height: 1.7; }
+.navbar { background: #181818; }
+.accent { color: #ff9aa8; }
+.nav-link.active { text-decoration: underline; text-underline-offset: .4rem; }
+.btn-primary { --bs-btn-bg: var(--bs-primary); --bs-btn-border-color: var(--bs-primary); --bs-btn-hover-bg: #94192a; --bs-btn-hover-border-color: #94192a; --bs-btn-active-bg: #801424; --bs-btn-active-border-color: #801424; --bs-btn-color: white; }
+/* I keep keyboard focus visible and hide the skip link until it is focused. */
+:focus-visible { outline: 3px solid #ffb5c0; outline-offset: 4px; }
+.skip-link { position: absolute; top: -100px; left: 1rem; z-index: 100; padding: .75rem; background: white; color: black; }
+.skip-link:focus { top: 1rem; }
+/* I place the hero text below the image on phones to avoid cropping the portraits. */
+.hero { position: relative; background: #181818; }
+.hero-image { width: 100%; height: auto; display: block; }
+.hero-copy { padding-top: 2rem; padding-bottom: 2rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: .15em; font-size: .85rem; color: #ff9aa8; }
+.card { background: #202020; }
+.project-image { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.gallery-image { width: 100%; aspect-ratio: 2/3; object-fit: cover; }
+img { max-width: 100%; height: auto; }
+@media (min-width: 768px) {
+  .hero-image { height: clamp(380px, 42vw, 620px); object-fit: cover; }
+  .hero-copy { padding-top: 3rem; padding-bottom: 3rem; }
+}
+/* I respect the visitor's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* I preserve the original photo proportions in each collection. */
+.collection-image { display: block; height: auto; }

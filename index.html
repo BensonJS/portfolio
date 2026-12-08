@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jolly Film creative portfolio — Home.">
+  <title>Home | Jolly Film</title>
+  <!-- I use Bootstrap for responsive layouts and Animate.css for a subtle entrance animation. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <!-- I include a skip link so keyboard users can reach the main content. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  
+<header>
+  <!-- I use Bootstrap to create a responsive navigation menu. -->
+  <nav class="navbar navbar-expand-md">
+    <div class="container py-2">
+
+      <a class="navbar-brand fw-bold" href="/">
+        JOLLY<span class="accent">FILM.</span>
+      </a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navigation"
+        aria-controls="navigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navigation">
+        <ul class="navbar-nav ms-auto gap-md-3">
+          <li class="nav-item">
+            <a class="nav-link" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="photography.html">Photography</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="films.html">Films</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <picture>
+  <source media="(min-width: 768px)" srcset="images/hero-small.webp 600w, images/hero-large.webp 1600w" sizes="100vw">
+  <img src="images/hero-small.webp" srcset="images/hero-small.webp 600w, images/hero-large.webp 1600w" sizes="100vw" width="2048" height="683" class="img-fluid hero-image" alt="Wide collage of five creative portraits" fetchpriority="high">
+</picture>
+      <div class="hero-copy container animate__animated animate__fadeIn"><p class="eyebrow">Photography / Film / Digital Design</p><h1 class="display-3 fw-bold">Stories through my lens.</h1><p class="lead">Welcome to my creative portfolio.</p><a class="btn btn-primary" href="#featured">Explore my work</a></div>
+    </section>
+    <!-- I use Bootstrap columns so projects stack on smaller screens. -->
+    <section class="container py-5" id="featured"><h2 class="mb-4">Featured projects</h2><div class="row row-cols-1 row-cols-md-3 g-4"><div class="col"><article class="card h-100"><picture>
+  <source media="(min-width: 768px)" srcset="images/roses-01-small.webp 600w, images/roses-01-large.webp 1348w" sizes="(min-width: 768px) 33vw, 100vw">
+  <img src="images/roses-01-small.webp" srcset="images/roses-01-small.webp 600w, images/roses-01-large.webp 1348w" sizes="(min-width: 768px) 33vw, 100vw" width="1348" height="756" class="img-fluid card-img-top project-image" alt="A man holding a red rose in a forest" loading="lazy">
+</picture><div class="card-body"><h3 class="h4">Roses</h3><p>Film stills from digi60 short film.</p><a href="films.html#roses" class="stretched-link">Explore Roses</a></div></article></div><div class="col"><article class="card h-100"><picture>
+  <source media="(min-width: 768px)" srcset="images/photography-small.webp 600w, images/photography-large.webp 1600w" sizes="(min-width: 768px) 33vw, 100vw">
+  <img src="images/photography-small.webp" srcset="images/photography-small.webp 600w, images/photography-large.webp 1600w" sizes="(min-width: 768px) 33vw, 100vw" width="2048" height="1152" class="img-fluid card-img-top project-image" alt="Five portraits with varied lighting and styling" loading="lazy">
+</picture><div class="card-body"><h3 class="h4">Portraits</h3><p>A collection of creative portrait photography.</p><a href="photography.html" class="stretched-link">Explore Portraits</a></div></article></div><div class="col"><article class="card h-100"><picture>
+  <source media="(min-width: 768px)" srcset="images/i-hear-you-01-small.webp 600w, images/i-hear-you-01-large.webp 1600w" sizes="(min-width: 768px) 33vw, 100vw">
+  <img src="images/i-hear-you-01-small.webp" srcset="images/i-hear-you-01-small.webp 600w, images/i-hear-you-01-large.webp 1600w" sizes="(min-width: 768px) 33vw, 100vw" width="2048" height="1080" class="img-fluid card-img-top project-image" alt="A woman seated at a table near a window" loading="lazy">
+</picture><div class="card-body"><h3 class="h4">I Hear You</h3><p> film stills from a short film.</p><a href="films.html#i-hear-you" class="stretched-link">Explore I Hear You</a></div></article></div></div></section>
+    <section class="container py-4"><h2>Behind the work</h2><p class="lead">I enjoy exploring visual storytelling through photography, film and digital media.</p><a href="about.html" class="btn btn-outline-light">About me</a></section>
+  </main>
+  <footer class="border-top py-4 mt-5"><div class="container d-flex flex-wrap justify-content-between gap-3"><span>© 2026 Jolly Film</span><a href="contact.html">Contact &amp; social links</a></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
